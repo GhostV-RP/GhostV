@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM Server</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@300;600&display=swap');
+        
+        body { 
+            background-color: #0a0a0a; 
+            color: #eeeeee; 
+            font-family: 'Inter', sans-serif;
+        }
+        .font-header { font-family: 'Orbitron', sans-serif; }
+        
+        .hero-red {
+            background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(153, 27, 27, 0.4)), 
+                        url('https://www.eugamehost.com/blog/content/images/size/w1200/2025/07/original_webp_header_cover_Five_M_c82d1daf1c.webp');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .red-glow:hover {
+            box-shadow: 0 0 20px rgba(220, 38, 38, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="sticky top-0 z-50 bg-black/80 backdrop-blur-md border-b border-red-900/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-3xl font-header font-black tracking-widest text-white">
+                Ghost<span class="text-red-600">V</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold uppercase text-sm tracking-widest">
+                <a href="#about" class="hover:text-red-500 transition">Über uns</a>
+                <a href="#stats" class="hover:text-red-500 transition">Status</a>
+                <a href="https://discord.gg/deinlink" class="text-red-500 border border-red-600 px-4 py-1 rounded hover:bg-red-600 hover:text-white transition">Discord</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-red min-h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <h1 class="font-header text-6xl md:text-8xl font-black mb-6 uppercase italic tracking-tighter">
+                Hardcore <span class="text-red-600">Roleplay</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-300 mb-10 font-light tracking-wide">
+                Kein Kinderspiel. Keine Gnade. Nur du und die Straße.
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="fivem://connect/deine-ip" class="bg-red-600 text-white font-header px-10 py-4 rounded-sm text-xl red-glow transition-all transform hover:-translate-y-1">
+                    JETZT BEITRETEN
+                </a>
+                <a href="#rules" class="bg-transparent border-2 border-white px-10 py-4 rounded-sm font-header text-xl hover:bg-white hover:text-black transition-all">
+                    REGELWERK
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-[#0f0f0f]">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-header text-4xl font-bold mb-6 border-l-4 border-red-600 pl-4 text-red-600">UNSERE SERVER</h2>
+                <p class="text-gray-400 leading-relaxed mb-6">
+                    Wir Hoffen auf eine gute Ruckmeldung um den server BESSER zu machen
+                </p>
+                <ul class="space-y-3 text-sm uppercase tracking-widest">
+                    <li class="flex items-center"><span class="text-red-600 mr-2">✔</span> Realistische Wirtschaft</li>
+                    <li class="flex items-center"><span class="text-red-600 mr-2">✔</span> Custom Scripts & MLOs</li>
+                    <li class="flex items-center"><span class="text-red-600 mr-2">✔</span> Aktives Server-Team</li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-red-900/10 border border-red-900/30 p-8 text-center rounded-xl">
+                    <div class="text-4xl font-header font-bold text-red-600">48</div>
+                    <div class="text-xs uppercase text-gray-500">Slots</div>
+                </div>
+                <div class="bg-red-900/10 border border-red-900/30 p-8 text-center rounded-xl">
+                    <div class="text-4xl font-header font-bold text-red-600">16+</div>
+                    <div class="text-xs uppercase text-gray-500">Whitelist</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-red-900/20 text-center">
+        <h3 class="font-header text-2xl mb-6">Mach den <span class="text-red-600">Job</span> Den du möchtest</h3>
+        <div class="flex justify-center space-x-6 text-gray-500">
+            <a href="#" class="hover:text-red-500">TikTok</a>
+            <a href="#" class="hover:text-red-500">Instagram</a>
+            <a href="#" class="hover:text-red-500">YouTube</a>
+        </div>
+        <p class="mt-10 text-[10px] text-gray-600 uppercase tracking-[0.3em]">
+            &copy; 2026 GhostV ROLEPLAY
+        </p>
+    </footer>
+
+</body>
+</html>
